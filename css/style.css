@@ -1,0 +1,587 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+header {
+    background-color: #14532d;
+    color: white;
+    padding: 20px;
+}
+
+.school-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.school-logo {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    border-radius: 20%;
+    background-color: white;
+    padding: 5px;
+}
+
+.school-name {
+    text-align: left;
+}
+
+.school-name h1 {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.school-name p {
+    margin-top: 5px;
+    font-size: 15px;
+    color: #e5f5e9;
+}
+nav {
+    background-color: #0f3d24;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 14px 20px;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #a7f3d0;
+}
+.hero {
+    background: linear-gradient(rgba(15, 61, 36, 0.85), rgba(15, 61, 36, 0.85));
+    background-color: #276749;
+    padding: 90px 20px;
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.welcome-text {
+    color: #d1fae5;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #166534;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 5px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #0f3d24;
+}
+
+.register-btn {
+    background-color: white;
+    color: #14532d;
+}
+
+.register-btn:hover {
+    background-color: #e5e7eb;
+}
+
+.small-btn {
+    padding: 8px 14px;
+    font-size: 13px;
+}
+
+.archive-btn {
+    background-color: #991b1b;
+}
+
+.archive-btn:hover {
+    background-color: #7f1d1d;
+}
+.about-section,
+.portal-section,
+.contact-section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.about-section h2,
+.portal-section h2,
+.contact-section h2 {
+    color: #14532d;
+    margin-bottom: 18px;
+    font-size: 27px;
+}
+
+.about-section p,
+.contact-section p {
+    max-width: 850px;
+    margin: 10px auto;
+}
+
+.section-description {
+    margin-bottom: 25px;
+}
+
+.portal-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.portal-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    text-align: left;
+    border: 1px solid #e5ebe5;
+}
+
+.portal-card h3 {
+    color: #166534;
+    margin-bottom: 10px;
+}
+
+.join-section {
+    background-color: #e8f3eb;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.join-section h2 {
+    color: #14532d;
+    margin-bottom: 12px;
+}
+
+.join-section p {
+    margin-bottom: 20px;
+}
+.form-container {
+    background-color: white;
+    width: 90%;
+    max-width: 470px;
+    margin: 45px auto;
+    padding: 35px;
+    border-radius: 10px;
+    border: 1px solid #e5ebe5;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.form-container h2 {
+    text-align: center;
+    color: #14532d;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 6px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    background-color: white;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #166534;
+    box-shadow: 0 0 5px rgba(22, 101, 52, 0.15);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.full-btn {
+    width: 100%;
+    margin: 22px 0 10px;
+}
+
+.form-footer {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.form-footer a,
+.back-link {
+    color: #166534;
+    font-weight: bold;
+}
+
+/* MESSAGES */
+.message {
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.message.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.message.success {
+    background-color: #dcfce7;
+    color: #166534;
+}
+.dashboard-header {
+    background-color: #14532d;
+    color: white;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.dashboard-header h1 {
+    font-size: 25px;
+}
+
+.dashboard-header p {
+    font-size: 14px;
+    color: #d1fae5;
+}
+
+.dashboard-header a {
+    color: white;
+    background-color: #991b1b;
+    padding: 9px 16px;
+    border-radius: 5px;
+}
+
+.dashboard-header a:hover {
+    background-color: #7f1d1d;
+}
+.dashboard-container {
+    width: 92%;
+    max-width: 1250px;
+    margin: 35px auto;
+}
+
+.stats-container,
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.stat-card,
+.dashboard-card {
+    background-color: white;
+    padding: 23px;
+    border-radius: 9px;
+    border: 1px solid #e5ebe5;
+    border-left: 4px solid #198754;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card h3,
+.dashboard-card h3 {
+    color: #68736b;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.stat-card p,
+.dashboard-card p {
+    color: #14532d;
+    font-size: 22px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.balance-card {
+    border-left-color: #d97706;
+}
+
+.balance-card p {
+    color: #b45309;
+}
+.student-card,
+.records-section,
+.dashboard-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 9px;
+    border: 1px solid #e5ebe5;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.student-card h2,
+.records-section h2,
+.dashboard-section h2 {
+    color: #14532d;
+    font-size: 21px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5ebe5;
+}
+
+.welcome-section {
+    background: linear-gradient(120deg, #14532d, #22834c);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.welcome-section h2 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.welcome-section p {
+    color: #e5f5e9;
+}
+
+.student-badge {
+    display: inline-block;
+    background-color: white;
+    color: #14532d;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.student-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.student-details div,
+.student-details p {
+    background-color: #f5f8f5;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #edf1ed;
+    font-size: 14px;
+}
+
+.student-details span {
+    display: block;
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.student-details strong {
+    color: #14532d;
+}
+.records-section,
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+    background-color: white;
+}
+
+th,
+td {
+    padding: 13px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+}
+
+th {
+    background-color: #14532d;
+    color: white;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+tr:nth-child(even) {
+    background-color: #f5f7f5;
+}
+
+tr:hover {
+    background-color: #e8f3eb;
+}
+
+footer {
+    background-color: #0f3d24;
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+@media (max-width: 950px) {
+    .stats-container,
+    .dashboard-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 600px) {
+    header {
+        padding: 15px 10px;
+    }
+
+    .school-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .school-logo {
+        width: 80px;
+        height: 80px;
+    }
+
+    .school-name {
+        text-align: center;
+    }
+
+    .school-name h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 15px;
+        padding: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 60px 18px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .about-section,
+    .portal-section,
+    .contact-section {
+        padding: 40px 5%;
+    }
+
+    .form-container {
+        padding: 25px 20px;
+        margin: 25px auto;
+    }
+
+    .dashboard-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .dashboard-container {
+        width: 94%;
+        margin: 22px auto;
+    }
+
+    .stats-container,
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .student-details {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-section {
+        padding: 22px;
+    }
+
+    .welcome-section h2 {
+        font-size: 22px;
+    }
+
+    .student-card,
+    .records-section,
+    .dashboard-section {
+        padding: 17px;
+    }
+}
